@@ -5,8 +5,8 @@ dotenv.config();
 
 export default defineConfig({
   dialect: "postgresql",
-  schema: "./src/db/schema.ts",
-  out: "./src/db/migrations",
+  schema: "./src/db/pg/models",
+  out: "./src/db/pg/migrations",
   dbCredentials: {
     url: process.env.DATABASE_URL!,
   },
