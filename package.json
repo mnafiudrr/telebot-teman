@@ -1,0 +1,30 @@
+{
+  "name": "tele-role",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "db:push": "bunx drizzle-kit push",
+    "db:seed": "bun src/db/seed.ts",
+    "db:studio": "bunx drizzle-kit studio"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^25.5.2",
+    "drizzle-kit": "^0.31.10"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google/genai": "^1.48.0",
+    "dotenv": "^17.4.0",
+    "drizzle-orm": "^0.45.2",
+    "grammy": "^1.42.0",
+    "groq-sdk": "^1.1.2",
+    "postgres": "^3.4.8",
+    "redis": "^5.11.0"
+  }
+}
