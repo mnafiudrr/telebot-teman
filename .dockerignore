@@ -1,0 +1,4 @@
+.env
+node_modules
+.git
+src/db/pg/migrations
